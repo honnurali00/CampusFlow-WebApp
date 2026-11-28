@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFlow | Classroom Management</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="loader" id="loader">
+        <div class="loader-logo">C<span>F</span></div>
+        <p>GETTING CAMPUS READY...</p>
+        <div class="loader-line"><span></span></div>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">C</span>
+            campus<span>flow.</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#workflow">How it works</a>
+            <a href="#roles">Who it's for</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="login-link">Log in</a>
+            <a href="register.html" class="nav-button">Get started ↗</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+
+            <div class="floating-shape shape-one"></div>
+            <div class="floating-shape shape-two"></div>
+            <div class="floating-shape shape-three"></div>
+
+            <div class="hero-content reveal">
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    YOUR CAMPUS, CONNECTED
+                </div>
+
+                <h1>
+                    Campus problems?
+                    <span class="highlight-text">We've got a flow.</span>
+                </h1>
+
+                <p class="hero-description">
+                    One smart place to report classroom issues,
+                    manage maintenance and keep your campus running smoothly.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="register.html" class="primary-button">
+                        Explore CampusFlow <span>↗</span>
+                    </a>
+                    <a href="#workflow" class="secondary-button">
+                        See how it works <span>↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <div class="avatar-stack">
+                        <span>🎓</span>
+                        <span>👩‍🏫</span>
+                        <span>🧑‍🔧</span>
+                    </div>
+                    <p>Made for every corner of your campus.</p>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="visual-sticker sticker-orange">LESS CHAOS <span>✦</span></div>
+                <div class="visual-sticker sticker-blue">MORE FLOW ↗</div>
+
+                <div class="dashboard-card">
+                    <div class="dashboard-top">
+                        <div>
+                            <span class="small-label">CAMPUS OVERVIEW</span>
+                            <h3>Hey, campus! 👋</h3>
+                        </div>
+                        <div class="dashboard-menu">•••</div>
+                    </div>
+
+                    <div class="dashboard-stats">
+                        <div class="stat-card stat-purple">
+                            <span>📋</span>
+                            <p>Total reports</p>
+                            <h2 class="counter" data-target="128">0</h2>
+                        </div>
+                        <div class="stat-card stat-yellow">
+                            <span>⚡</span>
+                            <p>In progress</p>
+                            <h2 class="counter" data-target="24">0</h2>
+                        </div>
+                    </div>
+
+                    <div class="activity-box">
+                        <div class="activity-heading">
+                            <strong>Recent activity</strong>
+                            <span>VIEW ALL ↗</span>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon orange-bg">💡</div>
+                            <div>
+                                <strong>Lighting issue</strong>
+                                <small>Room 204 · Block A</small>
+                            </div>
+                            <span class="status pending">Pending</span>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon blue-bg">❄️</div>
+                            <div>
+                                <strong>AC maintenance</strong>
+                                <small>Room 105 · Block B</small>
+                            </div>
+                            <span class="status progress">Working</span>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-icon green-bg">🪑</div>
+                            <div>
+                                <strong>Furniture repair</strong>
+                                <small>Room 301 · Block C</small>
+                            </div>
+                            <span class="status resolved">Resolved</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-bubble bubble-one">✨</div>
+                <div class="floating-bubble bubble-two">✓</div>
+            </div>
+        </section>
+
+        <!-- MARQUEE -->
+        <section class="marquee-section">
+            <div class="marquee-track">
+                <span>REPORT IT ✳</span>
+                <span>FIX IT ✳</span>
+                <span>TRACK IT ✳</span>
+                <span>MAKE IT FLOW ✳</span>
+                <span>REPORT IT ✳</span>
+                <span>FIX IT ✳</span>
+                <span>TRACK IT ✳</span>
+                <span>MAKE IT FLOW ✳</span>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="features section" id="features">
+            <div class="section-heading reveal">
+                <span class="eyebrow">WHAT MAKES US DIFFERENT</span>
+                <h2>Less running around.<br><span>More getting things done.</span></h2>
+                <p>Everything your campus needs to handle classroom issues in one place.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card feature-orange reveal">
+                    <div class="feature-icon">📣</div>
+                    <span class="feature-number">01 / REPORT</span>
+                    <h3>Speak up.<br>Get it noticed.</h3>
+                    <p>Students and faculty can report classroom problems quickly and easily.</p>
+                    <div class="feature-decoration">↗</div>
+                </article>
+
+                <article class="feature-card feature-blue reveal">
+                    <div class="feature-icon">📍</div>
+                    <span class="feature-number">02 / TRACK</span>
+                    <h3>Know what's<br>happening.</h3>
+                    <p>Follow every report and check its latest status without chasing updates.</p>
+                    <div class="feature-decoration">✳</div>
+                </article>
+
+                <article class="feature-card feature-purple reveal">
+                    <div class="feature-icon">🛠️</div>
+                    <span class="feature-number">03 / MANAGE</span>
+                    <h3>Right task.<br>Right person.</h3>
+                    <p>Technicians can view assigned work and keep maintenance organized.</p>
+                    <div class="feature-decoration">✦</div>
+                </article>
+
+                <article class="feature-card feature-yellow reveal">
+                    <div class="feature-icon">📊</div>
+                    <span class="feature-number">04 / OVERSEE</span>
+                    <h3>One clear<br>big picture.</h3>
+                    <p>Administrators can manage users, assignments and classroom reports.</p>
+                    <div class="feature-decoration">◎</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- WORKFLOW -->
+        <section class="workflow section" id="workflow">
+            <div class="workflow-heading reveal">
+                <span class="eyebrow">SIMPLE BY DESIGN</span>
+                <h2>Four steps.<br><span>One smoother campus.</span></h2>
+            </div>
+
+            <div class="steps">
+                <div class="step reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📝</div>
+                    <h3>Raise a request</h3>
+                    <p>Report the issue and provide its classroom location.</p>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🔎</div>
+                    <h3>Review & assign</h3>
+                    <p>The administrator reviews the report and assigns a technician.</p>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🔧</div>
+                    <h3>Get it fixed</h3>
+                    <p>The assigned technician works on the reported problem.</p>
+                </div>
+
+                <div class="step reveal">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">🎉</div>
+                    <h3>Close the issue</h3>
+                    <p>The issue status is updated once the work is completed.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROLES -->
+        <section class="roles section" id="roles">
+            <div class="section-heading reveal">
+                <span class="eyebrow">BUILT FOR THE WHOLE CAMPUS</span>
+                <h2>Different roles.<br><span>One shared space.</span></h2>
+            </div>
+
+            <div class="role-grid">
+                <div class="role-card role-student reveal">
+                    <span class="role-emoji">🎓</span>
+                    <h3>Students</h3>
+                    <p>Report classroom problems and follow their progress.</p>
+                </div>
+
+                <div class="role-card role-faculty reveal">
+                    <span class="role-emoji">👩‍🏫</span>
+                    <h3>Faculty</h3>
+                    <p>Raise requests and monitor classroom conditions.</p>
+                </div>
+
+                <div class="role-card role-technician reveal">
+                    <span class="role-emoji">🧑‍🔧</span>
+                    <h3>Technicians</h3>
+                    <p>View assigned tasks and update maintenance progress.</p>
+                </div>
+
+                <div class="role-card role-admin reveal">
+                    <span class="role-emoji">🧑‍💻</span>
+                    <h3>Administrators</h3>
+                    <p>Manage reports, users and technician assignments.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section section reveal">
+            <div class="cta-decoration">✳</div>
+            <span class="eyebrow">READY FOR A BETTER CAMPUS?</span>
+            <h2>Let's make campus<br><span>life flow better.</span></h2>
+            <p>Bring reporting, maintenance and management together.</p>
+            <a href="register.html" class="cta-button">Get started today ↗</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="logo">
+            <span class="logo-icon">C</span>
+            campus<span>flow.</span>
+        </a>
+        <p>Making classroom management simpler, one report at a time.</p>
+        <span>© 2026 CampusFlow. All rights reserved.</span>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

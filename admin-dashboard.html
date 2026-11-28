@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFlow | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <a href="index.html" class="logo">campusflow<span>.</span></a>
+
+        <p class="sidebar-label">ADMIN MENU</p>
+
+        <nav>
+            <a href="#overview" class="nav-link active">🏠 Overview</a>
+            <a href="#all-reports" class="nav-link">📋 Manage Reports</a>
+            <a href="#users" class="nav-link">👥 Manage Users</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <span>⚡</span>
+                <h4>Admin Control</h4>
+                <p>Manage your campus from one place.</p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">↪ Logout</button>
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <p class="eyebrow">ADMINISTRATION PORTAL</p>
+                <h1 id="welcomeTitle">Welcome, Admin! 👋</h1>
+                <p class="muted">Here's your campus management overview.</p>
+            </div>
+
+            <div class="profile-chip">
+                <div class="avatar" id="userAvatar">A</div>
+                <div>
+                    <strong id="userName">Admin</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+
+            <div class="section-heading">
+                <div>
+                    <h2>System overview</h2>
+                    <p class="muted">Monitor classroom activity at a glance.</p>
+                </div>
+
+                <span class="date-tag" id="todayDate"></span>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="stat-card orange">
+                    <span class="stat-icon">📋</span>
+                    <p>Total Reports</p>
+                    <h2 id="totalCount">0</h2>
+                    <small>All classroom reports</small>
+                </article>
+
+                <article class="stat-card blue">
+                    <span class="stat-icon">⏳</span>
+                    <p>Pending</p>
+                    <h2 id="pendingCount">0</h2>
+                    <small>Awaiting attention</small>
+                </article>
+
+                <article class="stat-card purple">
+                    <span class="stat-icon">🔧</span>
+                    <p>In Progress</p>
+                    <h2 id="progressCount">0</h2>
+                    <small>Being handled</small>
+                </article>
+
+                <article class="stat-card green">
+                    <span class="stat-icon">✅</span>
+                    <p>Resolved</p>
+                    <h2 id="resolvedCount">0</h2>
+                    <small>Completed reports</small>
+                </article>
+
+            </div>
+
+            <div class="stats-grid admin-extra-stats">
+
+                <article class="stat-card blue">
+                    <span class="stat-icon">👥</span>
+                    <p>Registered Users</p>
+                    <h2 id="userCount">0</h2>
+                    <small>Registered accounts</small>
+                </article>
+
+                <article class="stat-card orange">
+                    <span class="stat-icon">🧰</span>
+                    <p>Assigned Reports</p>
+                    <h2 id="assignedCount">0</h2>
+                    <small>Reports with a technician</small>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- REPORT MANAGEMENT -->
+        <section id="all-reports" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Manage classroom reports</h2>
+                    <p class="muted">Review, assign and update every issue.</p>
+                </div>
+            </div>
+
+            <div class="issue-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="statusFilter">Filter by status</label>
+
+                        <select id="statusFilter">
+                            <option value="All">All Statuses</option>
+                            <option value="Pending">Pending</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Resolved">Resolved</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priorityFilter">Filter by priority</label>
+
+                        <select id="priorityFilter">
+                            <option value="All">All Priorities</option>
+                            <option value="High">High</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Low">Low</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div id="adminReports"></div>
+
+            </div>
+        </section>
+
+        <!-- USER MANAGEMENT -->
+        <section id="users" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>User management</h2>
+                    <p class="muted">View registered CampusFlow accounts and their roles.</p>
+                </div>
+            </div>
+
+            <div class="issue-form">
+
+                <h3>Account directory</h3>
+                <p class="muted" style="margin:8px 0 20px;">
+                    Account details below are read from Supabase.
+                </p>
+
+                <p class="muted">Registered accounts are loaded directly from the Supabase profiles table. Create new accounts from the registration page.</p>
+
+
+                <div class="section-heading" style="margin-top:35px;">
+                    <div>
+                        <h3>Registered users</h3>
+                    </div>
+                </div>
+
+                <div id="usersList"></div>
+
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            Your campus, your control. <strong>campusflow.</strong>
+        </footer>
+
+    </main>
+</div>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>

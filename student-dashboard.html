@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusFlow | Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <a href="index.html" class="logo">campusflow<span>.</span></a>
+
+            <p class="sidebar-label">MENU</p>
+
+            <nav>
+                <a href="#overview" class="nav-link active">🏠 Overview</a>
+                <a href="#report" class="nav-link">📝 Report Issue</a>
+                <a href="#my-issues" class="nav-link">📋 My Reports</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-help">
+                    <span>💡</span>
+                    <h4>Need help?</h4>
+                    <p>Report classroom problems here.</p>
+                </div>
+
+                <button id="logoutBtn" class="logout-btn">
+                    ↪ Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <p class="eyebrow">STUDENT PORTAL</p>
+                    <h1 id="welcomeTitle">Welcome back! 👋</h1>
+                    <p class="muted">Here's what's happening with your reports.</p>
+                </div>
+
+                <div class="profile-chip">
+                    <div class="avatar" id="userAvatar">S</div>
+                    <div>
+                        <strong id="userName">Student</strong>
+                        <small>Student</small>
+                    </div>
+                </div>
+            </header>
+
+            <!-- OVERVIEW -->
+            <section id="overview">
+                <div class="section-heading">
+                    <div>
+                        <h2>Your overview</h2>
+                        <p class="muted">A quick look at your classroom reports.</p>
+                    </div>
+                    <span class="date-tag" id="todayDate"></span>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card orange">
+                        <span class="stat-icon">📨</span>
+                        <p>Total Reports</p>
+                        <h2 id="totalCount">0</h2>
+                        <small>All submitted issues</small>
+                    </article>
+
+                    <article class="stat-card blue">
+                        <span class="stat-icon">⏳</span>
+                        <p>Pending</p>
+                        <h2 id="pendingCount">0</h2>
+                        <small>Waiting for attention</small>
+                    </article>
+
+                    <article class="stat-card purple">
+                        <span class="stat-icon">🛠️</span>
+                        <p>In Progress</p>
+                        <h2 id="progressCount">0</h2>
+                        <small>Currently being handled</small>
+                    </article>
+
+                    <article class="stat-card green">
+                        <span class="stat-icon">✅</span>
+                        <p>Resolved</p>
+                        <h2 id="resolvedCount">0</h2>
+                        <small>Successfully completed</small>
+                    </article>
+                </div>
+            </section>
+
+            <!-- REPORT FORM -->
+            <section id="report" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Report a classroom issue</h2>
+                        <p class="muted">Tell us what's wrong. We'll take it from here.</p>
+                    </div>
+                    <span class="section-emoji">✨</span>
+                </div>
+
+                <form id="issueForm" class="issue-form">
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="issueTitle">Issue title</label>
+                            <input
+                                type="text"
+                                id="issueTitle"
+                                placeholder="e.g. Projector not working"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="issueCategory">Category</label>
+                            <select id="issueCategory" required>
+                                <option value="">Select category</option>
+                                <option>Electrical</option>
+                                <option>Projector / Smart Board</option>
+                                <option>Furniture</option>
+                                <option>Internet / Network</option>
+                                <option>Cleanliness</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="classroom">Classroom</label>
+                            <input
+                                type="text"
+                                id="classroom"
+                                placeholder="e.g. Room 204"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="priority">Priority</label>
+                            <select id="priority" required>
+                                <option value="">Select priority</option>
+                                <option>Low</option>
+                                <option>Medium</option>
+                                <option>High</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="issueDescription">Description</label>
+                        <textarea
+                            id="issueDescription"
+                            rows="4"
+                            placeholder="Describe the issue..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Report →
+                    </button>
+
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </section>
+
+            <!-- MY REPORTS -->
+            <section id="my-issues" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent reports</h2>
+                        <p class="muted">Keep track of the issues you've submitted.</p>
+                    </div>
+                </div>
+
+                <div class="reports-container">
+                    <div class="reports-header">
+                        <span>ISSUE DETAILS</span>
+                        <span>PRIORITY</span>
+                        <span>STATUS</span>
+                    </div>
+
+                    <div id="reportsList">
+                        <div class="empty-state">
+                            <span>📭</span>
+                            <h3>No reports yet</h3>
+                            <p>Your submitted reports will appear here.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">
+                Made for better classrooms. <strong>campusflow.</strong>
+            </footer>
+
+        </main>
+    </div>
+
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | CampusFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body class="auth-page">
+
+    <header class="auth-navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">C</span>
+            campus<span>flow.</span>
+        </a>
+
+        <a href="register.html">Create an account ↗</a>
+    </header>
+
+    <main class="auth-main">
+
+        <section class="auth-info">
+            <span class="eyebrow">WELCOME BACK TO CAMPUSFLOW</span>
+
+            <h1>
+                Your campus.
+                <span>Your dashboard.</span>
+            </h1>
+
+            <p>
+                Sign in to report classroom issues, manage requests
+                and keep everything moving smoothly.
+            </p>
+
+            <div class="auth-illustration">🚀</div>
+        </section>
+
+        <section class="auth-card">
+
+            <span class="eyebrow">LET'S GET STARTED</span>
+
+            <h2>Welcome back! 👋</h2>
+
+            <p class="auth-subtitle">
+                Enter your account details to continue.
+            </p>
+
+            <form class="auth-form" id="loginForm">
+
+                <div class="form-group">
+                    <label for="loginRole">LOGIN AS</label>
+
+                    <select id="loginRole" required>
+                        <option value="">Select your role</option>
+                        <option value="Student">Student</option>
+                        <option value="Faculty">Faculty</option>
+                        <option value="Technician">Technician</option>
+                        <option value="Admin">Administrator</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginEmail">EMAIL ADDRESS</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">PASSWORD</label>
+
+                    <div class="password-wrap">
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="loginPassword"
+                        >
+                            SHOW
+                        </button>
+                    </div>
+                </div>
+
+                <div class="auth-message" id="loginMessage"></div>
+
+                <button type="submit" class="auth-submit">
+                    Sign in to CampusFlow ↗
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Create one</a>
+            </p>
+
+            <a href="index.html" class="auth-back">← Back to homepage</a>
+
+        </section>
+
+    </main>
+
+    <footer class="auth-footer">
+        © 2026 CampusFlow. All rights reserved.
+    </footer>
+    
+    <script type="module" src="auth.js"></script></body>
+</html>
